@@ -281,11 +281,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_113]—Soller Childs Gambit**
+> **[GAMBIT_084]—Giuoco Piano Pierce Gambit**
 >
-> * **Moves:** `1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4 Qb4+`
-> * **Tactical Profile:** *High-velocity tactical sequence engineering a triple threat targeting the b2, d4, and f4 parameters simultaneously.*
-> * **System Status:** `CRITICAL_ATTACK_VECTOR`
+> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.O-O Nf6 5.d4`
+> * **Tactical Profile:** *Tactical lightning strike bypassing slow setup protocols to break open vertical channels early.*
+> * **System Status:** `ENGINE_APPROVED`
 
 <!-- CHESS_WISDOM_END -->
 
