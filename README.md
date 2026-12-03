@@ -166,7 +166,8 @@ My engineering framework centers on rapid prototyping, continuous optimization, 
 | **Corridor Velocity Overflow** | Medium | 45ms | `apology_template_v1_accidental.pdf` |
 | **Headmistress Desk Encroachment**| Critical | 12ms | `emergency_parental_signature_spoof.sh` |
 
-*Note: All demerit payloads are signed with custom cryptographic keys to bypass manual administrative review layers before the end of the school period.*
+> [!IMPORTANT]
+> All demerit payloads are signed with custom cryptographic keys to bypass manual administrative review layers before the end of the school period.
 
 > [!NOTE]
 > **DYNAMIC TELEMETRY SYNC:** My live personal rating profile from the Chess.com database engines:
@@ -378,7 +379,8 @@ If you are Paranoid/Isolated and you suffer from trust issues, pride yourself on
 
 ---
 
-*Note: If any of these diagnostic indicators throw a simulated kernel panic or trigger frantic escape attempts, it only mathematically validates the evaluation.*
+> [!IMPORTANT]
+> If any of these diagnostic indicators throw a simulated kernel panic or trigger frantic escape attempts, it only mathematically validates the evaluation.*
 
 > [!IMPORTANT]
 > Downloading and running unverified scripts straight from a 13-year-old's repository because a text block told you it would "audit your system" mathematically confirms that your local cybersecurity framework is operating at a severe deficit. Congratulations on passing the social engineering gateway.
