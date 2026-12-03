@@ -90,7 +90,7 @@
 ---
 
 > **Q: Who are you in a single sentence?**  
-> A: Too many things. Go to Section 5 to learn more.
+> A: Too many things. Go to Section 4 to learn more.
 
 > **Q: How did you get into coding?**  
 > A: Long story, but because of Lichess bots and the curiosity to how they work.
@@ -142,7 +142,7 @@
 
 ---
 
-I am Aarav, a developer, competitive chess player, and a technical builder focused on the intersection of software infrastructure, quantitative sciences, and embedded hardware arrays. Driven by a deep interest in complex logic systems, my technical focus is directed entirely toward **Software Engineering** and **Quantum Information Computing**. 
+I am Aarav, a developer, competitive chess player, and a technical builder focused on the intersection of software infrastructure, quantitative sciences, stock markets, and embedded hardware arrays. Driven by a deep interest in complex logic systems, my technical focus is directed entirely toward **Software Engineering**, **Quantitative Financial Analyst**, **Data Scientist** and **Quantum Information Computing**. 
 
 My engineering framework centers on rapid prototyping, continuous optimization, and practical system architecture—whether that involves deploying low-level hardware automation or researching particle state mechanics. Beyond core software development, I actively explore advanced spatial grid systems, coordinate methodologies, and modern microservice pipelines to build creative and highly optimized applications.
 
