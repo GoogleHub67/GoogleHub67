@@ -103,56 +103,6 @@
 | 🌍 **Location** | 127.0.0.1 |
 | 🗣️ **Languages** | English |
 
-### 💡 What Drives Me & Current Focus
-- 🔭 **Endless curiosity:** Always asking "how does this work?" and diving into new rabbit holes, that's why my teachers are always angry
-- 🔍 **Deep dives:** Connecting ideas across science, code, business, and the real world
-- 🌱 **Currently exploring & learning:** Lots of things
-- 🚀 **Working on:** My brainrot programming language and Lichess bot
-- 🧩 **Side projects:** Weekend scripts, mini-games, and cool experiments
-
-### 💻 Tech, Hardware & Engineering
-- 🤖 **Coding & AI/ML:** Building software, exploring machine learning, and solving CS problems
-- 🛡️ **Cybersecurity:** Learning how systems work and how to keep them secure
-- 🖥️ **PC Building & Repair:** Custom PC builds, hardware troubleshooting, and tech tinkering
-- 🦾 **Robotics & IoT:** Connecting code with real-world sensors and hardware
-
-### 🔬 Science, Math & Research
-- ⚛️ **Quantum Physics & Chemistry:** Exploring how the universe works at the smallest scales
-- 📐 **Mathematics & Geography:** Numbers, patterns, logic, and understanding the world
-- 🔬 **Research:** Reading scientific research papers to stay curious and learn deep concepts
-
-### 📈 Business, Strategy & Speaking
-- 💼 **Finance & Business:** Studying stocks, commerce, markets, and entrepreneurship
-- 🎙️ **Debate:** Arguing, chaos and exploring big ideas
-- ✍️ **Author in progress:** Writing books and putting stories and ideas onto digital paper
-
-### 🏆 Games, Sports & Beyond Coding
-- ♟️ **Chess:** Strategy, tactics, and calculation
-- 🏏 **Cricket:** Playing and following the game
-- 🧊 **Cubing:** Speedsolving twisty puzzles
-- 🎨 **Creative side:** I'm a robot, no creativity (or maybe a lot?)
-- 🎧 **Vibe & Fuel:** Coding with music on, powered by pizza and snacks 🍕
-- 🎮 **Main Games:** Chess, Cyberpunk 2077, Geometry Dash, Minecraft
-- 📚 **Top Books:** Quantum Physics and Coding-related books from 2005
-- 🏠 **My Setup:** A nuclear reactor you will be shocked to see
-- 👤 **Favourite Personalities:** Linus Torvalds, Claude Shannon, Alan Turing, and Dennis Ritchie
-
-### 🛠️ Setup & Tech Stack
-- 💻 **Setup:** Go to Section 4 to learn more
-- 🔧 **Languages & Tools:** Go to Section 4 to learn more
-
-### 🌟 Featured Projects, Stats & Connect
-- 🏆 **Proudest win:** Too much to say to fit in one line...
-- 🔥 **GitHub Activity:** Check out my stats and repos below!
-- 🌟 **Ask me about:** PC builds, chess strategies, AI, cricket, or a cool research paper I read recently!
-- ⚡ **Fun fact:** If you do the math, I actually play **1 hour and 40 minutes** of cricket daily during school hours. Here is the breakdown:
-  - **Lunch:** 30 minutes total — 15 minutes for cricket, and 15 minutes for eating and talking.
-  - **Transition breaks:** 5 minutes per period (1 minute for setup and 4 minutes for playing).
-  - **Total periods:** 8 periods.
-  - **Transition play time:** 4 × 8 = 32 minutes.
-  - **CT Period:** 1 hour total, with 50 minutes spent playing cricket.
-  - **Total calculation:** 15 + 50 + 32 = 97 minutes (roughly 100 minutes, or **1 hour and 40 minutes**).
-
 > **Global Trajectory: 48 Target Cities I Want to Visit**
 <details>
   <summary><b>🌍 Click to expand the Global Target Navigation Array (48 Cities)...</b></summary>
@@ -454,7 +404,7 @@ If you are Paranoid/Isolated and you suffer from trust issues, pride yourself on
 
 ### ⚙️ Environment Configuration
 
-My complete local environment setups, hardware tracking arrays, and package dependencies are version-controlled and fully cataloged across modular manifests.
+My complete local environment setups, hardware tracking arrays, and package dependencies are version-controlled and fully catalogued across modular manifests.
 
 🔗 **[Explore My Complete Environment & Dependencies](https://www.github.com/GoogleHub67/all-tools-i-use/blob/main/README.md)**
 
@@ -468,26 +418,79 @@ My complete local environment setups, hardware tracking arrays, and package depe
 ## 🚀 Skills & Domain Expertise
 
 <details>
-    <summary><h3>💻 Deep Tech, Automation & Robotics</h3></summary>
-    
-#### 🖥️ Software & Automation Pipelines
-* **Scripting & Data Flows:** Building high-throughput Python and Scala pipelines, API connectors, and event-driven web scrapers.
-* **Environment & Algorithms:** Automating clean setups via PowerShell (`uv`, `pip`) and developing ML heuristics and rule-engines.
+  <summary><h3>💡 What Drives Me & Current Focus</h3></summary>
 
-#### 🛡️ Cybersecurity & Defensive Engineering
-> **SECURITY NOTICE:** My sandbox includes custom byte-scrapers to purge PII from unverified files. If your pipeline leaks credentials to public repos, automated bots will find them in 45 seconds anyway—saving you an audit.
-* **Data Sanitization:** Stripping PII and hidden metadata from documents using `pymupdf` (`fitz`).
-* **Recon & Hardening:** Auditing repo leak vectors, configuring security masks, and isolating scripts in local sandboxes.
+- 🔭 **Endless curiosity:** Always asking *"how does this work?"* and diving into new rabbit holes—that's why my teachers are always angry
+- 🔍 **Deep dives:** Connecting ideas across science, code, business, and the real world
+- 🌱 **Currently exploring & learning:** Lots of things
+- 🚀 **Working on:** My brainrot programming language and Lichess bot
+- 🧩 **Side projects:** Weekend scripts, web scrapers, mini-games, and cool experiments
+- ⚡ **Late-night workflow:** Turning random 2 AM *"what if"* thoughts into working prototypes before I forget them
+</details>
 
-#### 🔌 IoT & Embedded Systems
-* **Hardware & Firmware:** Prototyping automated arrays with Arduino and Raspberry Pi (Zero W/4) using custom GPIO microcode.
-* **Actuation & Circuits:** Writing PWM/stepper motor drivers for magnetic positioning and designing voltage-safe sensor circuits.
+<details>
+  <summary><h3>💻 Tech, Hardware & Engineering</h3></summary>
 
-#### 🔧 Custom PC Architecture & Diagnostics
-* **System Engineering:** Blueprinting desktop builds, optimizing static-pressure airflow, and managing power/thermal envelopes.
-* **Hardware Repair:** Diagnosing shorted circuits, replacing logic-board components, and recovering bricked firmware or corrupted OS/storage sectors.
+- 🤖 **Coding & AI/ML:** Building software, automated data pipelines, and exploring machine learning heuristics
+- 🛡️ **Cybersecurity & Cryptography:** Breaking systems to understand them, studying encryption, writing byte-scrapers to strip PII from unverified files, and keeping things locked down
+- 🖥️ **PC Building & Tinkering:** Custom PC builds, hardware troubleshooting, and tech tinkering
+- 🦾 **Robotics, IoT & Mechatronics:** Blending mechanics, electronics, and code with real-world sensors, motors, and hardware
+- 🔌 **Low-level curiosity:** Messing around with microcontrollers, GPIO pins, and seeing how software talks directly to metal
 
-##### 🏙️ "Nuclear Reactor" Rig Telemetry
+> **SECURITY PROTOCOL NOTICE:** My engineering sandbox involves writing custom byte-scraping utilities to purge PII strings from unverified documents. If your enterprise pipeline leaks user credentials into public repositories, do not worry—automated scraping bots will find them within 45 seconds anyway, saving you the trouble of running an audit.
+</details>
+
+<details>
+  <summary><h3>🔬 Science, Math & Research</h3></summary>
+
+- ⚛️ **Quantum Physics & Chemistry:** Exploring how the universe works at the smallest scales, from qubits and superposition to electron orbitals
+- 📐 **Olympiad-Level Math & Geography:** Number theory, combinatorics, patterns, logic, and understanding the world
+- 🔬 **Research:** Reading scientific research papers to stay curious and learn deep concepts
+- 🧮 **Math in code:** Translating abstract geometric logic and proofs into clean, functional algorithms
+</details>
+
+<details>
+  <summary><h3>📈 Business, Strategy & Speaking</h3></summary>
+
+- 💼 **Finance & Business:** Studying stocks, market trends, commerce, and building lean MVPs
+- 🎙️ **Debate:** Arguing, chaos, and exploring big ideas
+- ✍️ **Author in progress:** Writing books and putting stories and ideas onto digital paper
+- 📊 **Strategy & Risk:** Back-testing portfolio ideas and figuring out how to turn napkin sketches into scalable products
+</details>
+
+<details>
+  <summary><h3>🏆 Games, Sports & Beyond Coding</h3></summary>
+
+- ♟️ **Chess:** Strategy, sharp tactics, and calculation (1500 FIDE strength)
+- 🏏 **Cricket:** Playing the game and supporting **Team India (ICT)** 🇮🇳 & **Royal Challengers Bengaluru (RCB)** ❤️
+- 🧊 **Cubing:** Speedsolving twisty puzzles
+- 🎨 **Creative side:** I'm a robot, no creativity (or maybe a lot?)
+- 🎧 **Vibe & Fuel:** Coding with music on, powered by pizza and snacks 🍕
+- 🎮 **Main Games:** Chess, Cyberpunk 2077, Geometry Dash, Minecraft
+- 📚 **Top Books:** Quantum Physics and Coding-related books from 2005
+- 🏠 **My Setup:** A nuclear reactor you will be shocked to see (expand **Section 5** below 👇)
+- 👤 **Favourite Personalities:** Linus Torvalds, Claude Shannon, Alan Turing, and Dennis Ritchie
+- 🧠 **Tactical brain:** Over-analyzing cricket field placements, chess engine evals, and algorithm edge cases for fun
+</details>
+
+<details>
+  <summary><h3>🌟 Featured Projects, Stats & Connect</h3></summary>
+
+- 🏆 **Proudest win:** Too much to say to fit in one line...
+- 🔥 **GitHub Activity:** Check out my stats and repos below!
+- 🌟 **Ask me about:** PC builds, chess strategies, AI, cricket, or a cool research paper I read recently!
+- 💬 **Open to:** Cool collabs, weird coding ideas, or debating why a 2005 programming book still holds up
+- ⚡ **Fun fact:** If you do the math, I actually play **1 hour and 40 minutes** of cricket daily during school hours. Here is the breakdown:
+  - **Lunch:** 30 minutes total — 15 minutes for cricket, and 15 minutes for eating and talking.
+  - **Transition breaks:** 5 minutes per period (1 minute for setup and 4 minutes for playing).
+  - **Total periods:** 8 periods.
+  - **Transition play time:** 4 × 8 = 32 minutes.
+  - **CT Period:** 1 hour total, with 50 minutes spent playing cricket.
+  - **Total calculation:** 15 + 50 + 32 = 97 minutes (roughly 100 minutes, or **1 hour and 40 minutes**).
+</details>
+
+<details>
+  <summary><h3>🖥️ "Nuclear Reactor" PC Rig Telemetry</h3></summary>
 
 | Component | Hardware Specification | Active Profile | Idle Temp | Load Temp | Peak Power |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -500,53 +503,11 @@ My complete local environment setups, hardware tracking arrays, and package depe
 | **Case** | Corsair 4000D Airflow Matrix | High-Static Pressure | — | — | — |
 | **PSU** | 650W 80+ Certified Unit | Continuous Rail Sync | — | — | ~285W (Total) |
 
-> 📊 **Thermal & Power Envelope:** Peaks at **~285W** under heavy multi-threaded chess engine loads, maintaining a **56.1% PSU efficiency margin** inside a high-airflow Corsair 4000D chassis.
+> 📊 **System Thermal Envelope:** Operating at a stable baseline. The Corsair 4000D Airflow structural chassis ensures optimal ambient air intake, handling thermal distribution seamlessly. Total continuous power draw under heavy multi-threaded chess engine rendering cycles peaks at approximately **285W**, comfortably maintaining a **56.1% efficiency margin** on the power delivery network.
 
-> [!NOTE]
-> **⚠️ THERMAL LIABILITY CLAUSE:** Heavy multi-threaded engine evaluations trigger localized spikes up to **285W**. If you are on a corporate thin-and-light laptop, do not clone this repo—the author is not liable for desk melting, fan fragmentation, or sudden thermal workspace transformation.
+> **⚠️ REACTOR THERMAL LIABILITY CLAUSE:**
+> Running dynamic multi-threaded chess engine evaluations at maximum focus loads triggers localized power spikes up to **285W**. If your local development environment consists of a standard corporate-issue thin-and-light laptop, do not attempt to clone this repository. The author is not legally responsible for desk surface melting, internal fan fragmentation, or sudden thermal transformation of your workspace.
 </details>
-
-<details>
-  <summary><h3>🔬 Quantitative Sciences & Lit Formulation</h3></summary>
-
-#### ♟️ Strategic Chess & Engine Systems
-* **Tactical Calculation:** Navigating sharp, asymmetric variations and high-volatility positions (**1500 FIDE strength**).
-* **Engine Telemetry:** Profiling modular chess databases and experimenting with Lichess's async `lila` backend framework.
-
-#### ⚛️ Quantum Information Theory
-* **Quantum Mechanics & Qubits:** Analyzing superposition, entanglement, and wave-particle duality using matrix transformations, quantum logic gates, and noise suppression models.
-* **Hardware Research:** Tracking cryogenic quantum hardware architectures and execution models.
-
-#### 🧪 Subatomic Chemistry & Electron Geometries
-* **Orbitals & Bonding:** Modeling `s, p, d, f` sub-shell transitions, crystal lattices, and chemical reactivity via molecular orbital theory.
-
-#### 📐 Olympiad-Level Mathematics
-* **Discrete & Spatial Math:** Solving Olympiad-grade number theory, combinatorics, modular arithmetic proofs, and coordinate geometry puzzles.
-* **Algorithmic Translation:** Converting multi-dimensional geometric logic into clean, functional code.
-
-#### 📝 Technical & Research Writing
-* **Documentation & Whitepapers:** Authoring academic research papers, logic logs, and enterprise-grade open-source `README` manifests.
-</details>
-
-<details>
-  <summary><h3>📊 Venture Strategy & Tactical Systems</h3></summary>
-
-#### 📈 Quantitative Finance & Market Systems
-* **Modeling & Back-Testing:** Modeling macro trends, statistical risk, and algorithmic portfolio strategies against historical equity data.
-* **Data Pipelines:** Building automated financial models and relational SQL databases to evaluate compound return vectors.
-
-#### 💡 Startup Incubation & MVP Prototyping
-* **Zero-to-One Architecture:** Turning raw concepts into deployment-ready MVPs with defined user flows, lean tech stacks, and open-source cost optimization.
-</details>
-
-<details>
-  <summary><h3>🏏 Athletic Performance & Fandom</h3></summary>
-
-#### 🏏 Competitive Cricket & Kinetic Strategy
-* **District-Level Competitor:** Selected player competing in formal district tournaments, applying rotational mechanics and real-time ball analytics (seam, spin, pitch moisture) to shot execution.
-* **Die-Hard Fandom:** Proud supporter of **Team India (ICT)** 🇮🇳 and **Royal Challengers Bengaluru (RCB)** ❤️—analyzing match pacing, field placements, and pressure tactics.
-</details>
-
 
 ---
 
