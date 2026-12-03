@@ -418,8 +418,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 ## 🚀 Skills & Domain Expertise
 
 <details>
-  <summary><h3>💡 What Drives Me & Current Focus</h3></summary>
-
+  <summary><b>💡 What Drives Me & Current Focus</h3></summary>
+  <br/>
+      
 - 🔭 **Endless curiosity:** Always asking *"how does this work?"* and diving into new rabbit holes—that's why my teachers are always angry
 - 🔍 **Deep dives:** Connecting ideas across science, code, business, and the real world
 - 🌱 **Currently exploring & learning:** Lots of things
@@ -429,8 +430,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><h3>💻 Tech, Hardware & Engineering</h3></summary>
-
+  <summary><b>💻 Tech, Hardware & Engineering</h3></summary>
+  <br/>
+      
 - 🤖 **Coding & AI/ML:** Building software, automated data pipelines, and exploring machine learning heuristics
 - 🛡️ **Cybersecurity & Cryptography:** Breaking systems to understand them, studying encryption, writing byte-scrapers to strip PII from unverified files, and keeping things locked down
 - 🖥️ **PC Building & Tinkering:** Custom PC builds, hardware troubleshooting, and tech tinkering
@@ -441,8 +443,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><h3>🔬 Science, Math & Research</h3></summary>
-
+  <summary><b>🔬 Science, Math & Research</h3></summary>
+  <br/>
+      
 - ⚛️ **Quantum Physics & Chemistry:** Exploring how the universe works at the smallest scales, from qubits and superposition to electron orbitals
 - 📐 **Olympiad-Level Math & Geography:** Number theory, combinatorics, patterns, logic, and understanding the world
 - 🔬 **Research:** Reading scientific research papers to stay curious and learn deep concepts
@@ -450,8 +453,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><h3>📈 Business, Strategy & Speaking</h3></summary>
-
+  <summary><b>📈 Business, Strategy & Speaking</h3></summary>
+  <br/>
+      
 - 💼 **Finance & Business:** Studying stocks, market trends, commerce, and building lean MVPs
 - 🎙️ **Debate:** Arguing, chaos, and exploring big ideas
 - ✍️ **Author in progress:** Writing books and putting stories and ideas onto digital paper
@@ -459,8 +463,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><h3>🏆 Games, Sports & Beyond Coding</h3></summary>
-
+  <summary><b>🏆 Games, Sports & Beyond Coding</h3></summary>
+  <br/>
+      
 - ♟️ **Chess:** Strategy, sharp tactics, and calculation (1500 FIDE strength)
 - 🏏 **Cricket:** Playing the game and supporting **Team India (ICT)** 🇮🇳 & **Royal Challengers Bengaluru (RCB)** ❤️
 - 🧊 **Cubing:** Speedsolving twisty puzzles
@@ -474,8 +479,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><h3>🌟 Featured Projects, Stats & Connect</h3></summary>
-
+  <summary><b>🌟 Featured Projects, Stats & Connect</h3></summary>
+  <br/>
+      
 - 🏆 **Proudest win:** Too much to say to fit in one line...
 - 🔥 **GitHub Activity:** Check out my stats and repos below!
 - 🌟 **Ask me about:** PC builds, chess strategies, AI, cricket, or a cool research paper I read recently!
@@ -490,8 +496,9 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><h3>🖥️ "Nuclear Reactor" PC Rig Telemetry</h3></summary>
-
+  <summary><b>🖥️ "Nuclear Reactor" PC Rig Telemetry</h3></summary>
+  <br/>
+      
 | Component | Hardware Specification | Active Profile | Idle Temp | Load Temp | Peak Power |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **CPU** | AMD Ryzen 5 7600 (6C/12T) | Precision Boost Overdrive | ~42°C | ~78°C | 65W - 88W |
