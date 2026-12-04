@@ -227,10 +227,10 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_159]—English Nimzowitsch Flank Gambit**
+> **[GAMBIT_079]—Spassky Gambit**
 >
-> * **Moves:** `1.c4 e5 2.Nc3 Nf6 3.Nf3 e4 4.Ng5 b5 5.cxb5 d5`
-> * **Tactical Profile:** *Dynamic counter-disruption matrix utilizing deep wing sacrifices to crack white's foundational framework strategy.*
+> * **Moves:** `1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 d6`
+> * **Tactical Profile:** *High-friction King's Gambit branch pushing kinetic calculations straight into terminal velocity overdrive.*
 > * **System Status:** `VERIFIED_CHAOS`
 
 <!-- CHESS_WISDOM_END -->
