@@ -227,11 +227,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_087]—Caro-Kann Milner-Barry Gambit**
+> **[GAMBIT_159]—English Nimzowitsch Flank Gambit**
 >
-> * **Moves:** `1.e4 c6 2.d4 d5 3.e5 Bf5 4.g4 Bg6 5.h4 h5 6.e6`
-> * **Tactical Profile:** *Aggressive space strangulation layout designed to completely freeze black's defensive developer modules.*
-> * **System Status:** `CRITICAL_ATTACK_VECTOR`
+> * **Moves:** `1.c4 e5 2.Nc3 Nf6 3.Nf3 e4 4.Ng5 b5 5.cxb5 d5`
+> * **Tactical Profile:** *Dynamic counter-disruption matrix utilizing deep wing sacrifices to crack white's foundational framework strategy.*
+> * **System Status:** `VERIFIED_CHAOS`
 
 <!-- CHESS_WISDOM_END -->
 
