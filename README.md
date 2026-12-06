@@ -227,11 +227,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_099]—Uedemann Gambit**
+> **[GAMBIT_027]—Muzio Gambit**
 >
-> * **Moves:** `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Bc4`
-> * **Tactical Profile:** *Early piece coordinate target shift prioritizing rapid weapon positioning over direct positional safety rules.*
-> * **System Status:** `HIGH_VOLATILITY`
+> * **Moves:** `1.e4 e5 2.f4 exf4 3.Nf3 g5 4.Bc4 g4 5.O-O`
+> * **Tactical Profile:** *Extreme full-piece kingside detonation forcing absolute calculation overload down the f-file.*
+> * **System Status:** `CRITICAL_ATTACK_VECTOR`
 
 <!-- CHESS_WISDOM_END -->
 
