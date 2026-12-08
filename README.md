@@ -227,11 +227,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_167]—Caro-Kann De Bruycker Gambit**
+> **[GAMBIT_076]—Gunderam Gambit**
 >
-> * **Moves:** `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Na6 5.Bxa6 Qa5+ 6.c3 Qxa6`
-> * **Tactical Profile:** *Asymmetric queen deployment engine exploiting early piece swaps to gain permanent long-range scanning vectors.*
-> * **System Status:** `HIGH_VOLATILITY`
+> * **Moves:** `1.e4 e5 2.Nf3 f6 3.d4`
+> * **Tactical Profile:** *Aggressive punishment sequence designed to instantly expose structural deficits in fragile openings.*
+> * **System Status:** `CRITICAL_ATTACK_VECTOR`
 
 <!-- CHESS_WISDOM_END -->
 
