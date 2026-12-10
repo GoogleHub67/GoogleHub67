@@ -380,7 +380,7 @@ If you are Paranoid/Isolated and you suffer from trust issues, pride yourself on
 ---
 
 > [!IMPORTANT]
-> If any of these diagnostic indicators throw a simulated kernel panic or trigger frantic escape attempts, it only mathematically validates the evaluation.*
+> If any of these diagnostic indicators throw a simulated kernel panic or trigger frantic escape attempts, it only mathematically validates the evaluation.
 
 > [!IMPORTANT]
 > Downloading and running unverified scripts straight from a 13-year-old's repository because a text block told you it would "audit your system" mathematically confirms that your local cybersecurity framework is operating at a severe deficit. Congratulations on passing the social engineering gateway.
