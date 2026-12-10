@@ -227,11 +227,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_094]—Kadas Gambit**
+> **[GAMBIT_186]—Benoni Nimzowitsch Gambit**
 >
-> * **Moves:** `1.h4 d5 2.d4 e5`
-> * **Tactical Profile:** *Bizarre boundary-breaking response intended to fully fragment the opponent's processing engine.*
-> * **System Status:** `MAXIMUM_VOLATILITY`
+> * **Moves:** `1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6 6.e4 g6 7.f4 Bg7 8.Bb5+`
+> * **Tactical Profile:** *High-friction check insertion forcing asymmetric blockades that severely restrict black's defensive coordination arrays.*
+> * **System Status:** `CRITICAL_ATTACK_VECTOR`
 
 <!-- CHESS_WISDOM_END -->
 
