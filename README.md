@@ -227,11 +227,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_186]—Benoni Nimzowitsch Gambit**
+> **[GAMBIT_077]—Durao Gambit**
 >
-> * **Moves:** `1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6 6.e4 g6 7.f4 Bg7 8.Bb5+`
-> * **Tactical Profile:** *High-friction check insertion forcing asymmetric blockades that severely restrict black's defensive coordination arrays.*
-> * **System Status:** `CRITICAL_ATTACK_VECTOR`
+> * **Moves:** `1.d4 Nf6 2.e4 Nxe4`
+> * **Tactical Profile:** *Sudden central transposition framework catching standard Indian Defense setups off guard.*
+> * **System Status:** `MAXIMUM_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
 
