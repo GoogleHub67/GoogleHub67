@@ -227,11 +227,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_196]—Vienna Steinitz Gambit**
+> **[GAMBIT_187]—Caro-Kann Rasa-Studier Gambit**
 >
-> * **Moves:** `1.e4 e5 2.Nc3 Nc6 3.f4 exf4 4.d4 Qh4+ 5.Ke2`
-> * **Tactical Profile:** *Legendary calculation engine test white drives their own king directly into center files to claim complete structural spatial domination.*
-> * **System Status:** `VERIFIED_CHAOS`
+> * **Moves:** `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.f3 exf3 5.Nxf3`
+> * **Tactical Profile:** *Complete structural liquidation engine translating Caro-Kann defensive setups into an absolute open-field tactical playground.*
+> * **System Status:** `MAXIMUM_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
 
