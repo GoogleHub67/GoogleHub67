@@ -373,7 +373,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 ## 🚀 Skills & Domain Expertise
 
 <details>
-  <summary><b>💡 What Drives Me & Current Focus</summary>
+  <summary><b>💡 What Drives Me & Current Focus</b></summary>
   <br/>
       
 - 🔭 **Endless curiosity:** Always asking *"how does this work?"* and diving into new rabbit holes—that's why my teachers are always angry
@@ -385,7 +385,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><b>💻 Tech, Hardware & Engineering</summary>
+  <summary><b>💻 Tech, Hardware & Engineering</b></summary>
   <br/>
       
 - 🤖 **Coding & AI/ML:** Building software, automated data pipelines, and exploring machine learning heuristics
@@ -398,7 +398,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><b>🔬 Science, Math & Research</summary>
+  <summary><b>🔬 Science, Math & Research</b></summary>
   <br/>
       
 - ⚛️ **Quantum Physics & Chemistry:** Exploring how the universe works at the smallest scales, from qubits and superposition to electron orbitals
@@ -408,7 +408,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><b>📈 Business, Strategy & Speaking</summary>
+  <summary><b>📈 Business, Strategy & Speaking</b></summary>
   <br/>
       
 - 💼 **Finance & Business:** Studying stocks, market trends, commerce, and building lean MVPs
@@ -418,7 +418,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><b>🏆 Games, Sports & Beyond Coding</summary>
+  <summary><b>🏆 Games, Sports & Beyond Coding</b></summary>
   <br/>
       
 - ♟️ **Chess:** Strategy, sharp tactics, and calculation (1500 FIDE strength)
@@ -434,7 +434,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><b>🌟 Featured Projects, Stats & Connect</summary>
+  <summary><b>🌟 Featured Projects, Stats & Connect</b></summary>
   <br/>
       
 - 🏆 **Proudest win:** Too much to say to fit in one line...
@@ -451,7 +451,7 @@ My complete local environment setups, hardware tracking arrays, and package depe
 </details>
 
 <details>
-  <summary><b>🖥️ "Nuclear Reactor" PC Rig Telemetry</summary>
+  <summary><b>🖥️ "Nuclear Reactor" PC Rig Telemetry</b></summary>
   <br/>
       
 | Component | Hardware Specification | Active Profile | Idle Temp | Load Temp | Peak Power |
