@@ -212,18 +212,23 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 [![Dispense Chess Wisdom](https://img.shields.io/badge/System_Action-Dispense_Chess_Wisdom-FF5733?style=plastic&logo=github)](https://github.com/GoogleHub67/GoogleHub67/actions/workflows/chess_wisdom.yml)
 
 > **[SYSTEM MODULE STATUS: OPERATIONAL]**
-> This module functions as a dynamic theoretical sandbox engine. A background cron automation job automatically triggers every 24 hours to extract a random, hyper-volatile parent opening sequence from our local database matrix (`chess_tips.json`). The raw telemetry buffer is processed through a streaming formatting pipeline and injected directly down into the display panel below on autopilot. 
-> 
-> Want to bypass the system schedule and force a manual override execution? You can instantly trigger a standalone server pipeline instantiation by running the manual workflow step sequences below.
+> This module functions as a dynamic theoretical sandbox engine. A background cron automation job automatically triggers every 24 hours to extract a random, hyper-volatile parent opening sequence from our local database matrix (`chess_tips.json`). The raw telemetry buffer is processed through a streaming formatting pipeline and injected directly down into the display panel below on autopilot.
 
-**Execution Steps:**
-1. **Fork** this repository directly to your personal GitHub account.
-2. **Navigate** to your repository's top tab layout and click on **Settings** -> **Actions** -> **General**.
-3. **Scroll down** to the **Workflow permissions** block and select **Read and write permissions** to allow the runtime bot to update files.
-4. **Verify tracking anchors:** Ensure your `README.md` file contains the exact initialization block where you want the automated output to render given below.
-5. **Override schedule:** Head over to your repository's main **Actions** tab -> Select `Dispense Chess Wisdom` from the sidebar pipeline list.
-6. **Trigger pipeline:** Click the **Run workflow** dropdown on the right side, select your target branch, and click the green execution button.
-7. **Complete sync:** Return to your profile `README.md` dashboard array and watch the automated telemetry broadcast materialize in real-time.
+<details>
+  <summary><b>⚙️ Click to expand Manual Override Execution Steps (7-Step Setup)...</b></summary>
+  <br/>
+
+  Want to bypass the system schedule and force a manual override execution? You can instantly trigger a standalone server pipeline instantiation by running the manual workflow step sequences below:
+
+  1. **Fork** this repository directly to your personal GitHub account.
+  2. **Navigate** to your repository's top tab layout and click on **Settings** -> **Actions** -> **General**.
+  3. **Scroll down** to the **Workflow permissions** block and select **Read and write permissions** to allow the runtime bot to update files.
+  4. **Verify tracking anchors:** Ensure your `README.md` file contains the exact initialization block where you want the automated output to render given below.
+  5. **Override schedule:** Head over to your repository's main **Actions** tab -> Select `Dispense Chess Wisdom` from the sidebar pipeline list.
+  6. **Trigger pipeline:** Click the **Run workflow** dropdown on the right side, select your target branch, and click the green execution button.
+  7. **Complete sync:** Return to your profile `README.md` dashboard array and watch the automated telemetry broadcast materialize in real-time.
+
+</details>
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
@@ -587,6 +592,10 @@ Positional chess is slow and uninspiring. My opening philosophy centers entirely
 
 ## 📊 GitHub Stats
 
+<details>
+  <summary><b>📊 Click to expand live GitHub Engine Stats, Trophies & WakaTime Telemetry...</b></summary>
+  <br/>
+
 <!-- ROW 1: SHIELDS.IO CUSTOM ENGINE METRICS -->
 ### 📊 Custom Shields.io Engine Metrics
 
@@ -739,6 +748,8 @@ Markdown                 1 repo              █░░░░░░░░░░�
 
 > [!NOTE]
 > **COMPILATION TIME DRIFT:** The contribution histograms and activity cycles logged above are automatically rewritten by a background GitHub Action runner execution. If the timestamp looks slightly off, congratulations—you have discovered how server network latencies function across time zones.
+
+</details>
 
 ## 🕊️ In Loving Memory of GM Daniel Naroditsky (1995–2025)
 
