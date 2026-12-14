@@ -285,18 +285,10 @@ Think you can find the winning sequence? The official board position updates dai
 </p>
 
 ### 🎵 Sync into my Coding Jukebox Matrix
-Choosing a song is easily the hardest engineering challenge here. This is the high-volatility focus track running on my local hardware array right now:
-```text
-===========================================================================
-[JUKEBOX STATUS] ACTIVE | MODE: MAXIMUM FOCUS 🎧
-===========================================================================
-* Current Track : "Jazz In Paris"
-* Active Artist : "Media Right Productions"
-* System Vibe   : Pure Code Mode / Chill Paris Café Matrix ☕✨
-* Audio Stream  : █▄█▄█▄█▄█ 320kbps [BUFFERING LAYER: 100%]
-===========================================================================
-```
-👉 **[Click here to stream my current focus anthem on your device!](https://www.youtube.com/watch?v=mNLJMTRvyj8)**
+
+A curated loop of nostalgic throwbacks and timeless classics that keep my late-night coding sessions running smoothly. Whenever I'm hunting down bugs, building new features, or just taking a breather from the terminal, these comfort tracks bring back core memories and keep the momentum going. Tap into the matrix for good vibes, old-school energy, and zero syntax errors.
+
+🎧 **[Listen on Spotify](https://open.spotify.com/playlist/7D2hGKqAsG4OFsAWz2Nd6r)**
 
 ### 🔐 Hidden Text Puzzle
 
@@ -548,10 +540,6 @@ My complete local environment setups, hardware tracking arrays, and package depe
 | Physical Education & Sports | Grade A
 | Vocational Education (Financial Literacy) | Grade A
 | Art Education (Music / Theater / Dance) | Grade A
-
-> 💡 **System Index Context:** The developmental scales, competencies, and performance metrics listed in the evaluation matrix above follow standard growth metrics. The corresponding behavioral scales, assessment bands, and grading metrics can be analyzed in the system documentation.
->
-> 🔗 **[View Curricular Grading Scale & Growth Legend](./assets/grading_scale_legend.jpg)**
 
 <!-- =========================================================================
      SECTION 8: REPERTOIRE ENGINE: TACTICAL GAMBITS
