@@ -232,10 +232,10 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_187]—Caro-Kann Rasa-Studier Gambit**
+> **[GAMBIT_147]—Scotch Göring double-pawn Gambit**
 >
-> * **Moves:** `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.f3 exf3 5.Nxf3`
-> * **Tactical Profile:** *Complete structural liquidation engine translating Caro-Kann defensive setups into an absolute open-field tactical playground.*
+> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.c3 dxc3 5.Bc4 cxb2 6.Bxb2`
+> * **Tactical Profile:** *Absolute hardware liquidation runway white drops two structural elements to achieve extreme diagonal scanning output.*
 > * **System Status:** `MAXIMUM_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
