@@ -232,10 +232,10 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_147]—Scotch Göring double-pawn Gambit**
+> **[GAMBIT_008]—Danish Gambit**
 >
-> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.c3 dxc3 5.Bc4 cxb2 6.Bxb2`
-> * **Tactical Profile:** *Absolute hardware liquidation runway white drops two structural elements to achieve extreme diagonal scanning output.*
+> * **Moves:** `1.e4 e5 2.d4 exd4 3.c3`
+> * **Tactical Profile:** *Aggressive double pawn liquidation opening wide, unrestricted runways for white's attacking bishops.*
 > * **System Status:** `MAXIMUM_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
