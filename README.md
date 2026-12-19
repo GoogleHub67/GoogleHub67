@@ -232,10 +232,10 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_146]— Wade Tartakower Gambit**
+> **[GAMBIT_180]—Alapin Diemer Gambit**
 >
-> * **Moves:** `1.d4 d6 2.Nf3 Bg4 3.c4 Nd7 4.g3 Bxf3 5.exf3`
-> * **Tactical Profile:** *Early double-pawn structural dynamic configuration generating unexpected vertical defensive file systems.*
+> * **Moves:** `1.d4 d5 2.e4 dxe4 3.Be3 Nf6 4.f3`
+> * **Tactical Profile:** *Alternative central liquidation track accelerating horizontal scanning routes for kingside attacking metrics.*
 > * **System Status:** `HIGH_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
