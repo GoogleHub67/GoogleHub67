@@ -232,11 +232,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_058]—Wing Gambit**
+> **[GAMBIT_064]—Staunton Gambit**
 >
-> * **Moves:** `1.e4 c5 2.b4`
-> * **Tactical Profile:** *Anti-Sicilian flank disruption vector sacrificing spatial security to cleanly redirect white's center pawn pipeline.*
-> * **System Status:** `VERIFIED_CHAOS`
+> * **Moves:** `1.d4 f5 2.e4`
+> * **Tactical Profile:** *Anti-Dutch structural liquidation module opening vertical operations straight down the central lines.*
+> * **System Status:** `MAXIMUM_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
 
