@@ -232,10 +232,10 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_185]—Queen's Gambit Accepted Central Counter**
+> **[GAMBIT_016]—Nakhmonson Gambit**
 >
-> * **Moves:** `1.d4 d5 2.c4 dxc4 3.e4 e5 4.Nf3 exd4 5.Bxc4`
-> * **Tactical Profile:** *Immediate open-field tactical deployment sequence abandoning structural pawn units to claim complete vertical velocity down center files.*
+> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Nxe4 6.Nc3`
+> * **Tactical Profile:** *Extreme engine-overload module utilizing consecutive piece sacrifices to force frantic defensive loops.*
 > * **System Status:** `HIGH_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
