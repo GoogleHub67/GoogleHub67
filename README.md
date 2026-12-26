@@ -232,11 +232,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_016]—Nakhmonson Gambit**
+> **[GAMBIT_020]—Halloween Gambit**
 >
-> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Nxe4 6.Nc3`
-> * **Tactical Profile:** *Extreme engine-overload module utilizing consecutive piece sacrifices to force frantic defensive loops.*
-> * **System Status:** `HIGH_VOLATILITY`
+> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Nxe5`
+> * **Tactical Profile:** *A shock knight deletion strategy driving defensive black pieces into chaotic retreat pathways.*
+> * **System Status:** `VERIFIED_CHAOS`
 
 <!-- CHESS_WISDOM_END -->
 
