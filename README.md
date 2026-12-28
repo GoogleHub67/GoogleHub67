@@ -232,11 +232,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_056]—Schliemann-Jaenisch Gambit**
+> **[GAMBIT_066]—Hubsch Gambit**
 >
-> * **Moves:** `1.e4 e5 2.Nf3 Nc6 3.Bb5 f5`
-> * **Tactical Profile:** *High-friction flank counteroffensive designed to immediately disrupt white's Spanish structural grip.*
-> * **System Status:** `ENGINE_APPROVED`
+> * **Moves:** `1.d4 Nf6 2.Nc3 d5 3.e4 Nxe4 4.Nxe4 dxe4`
+> * **Tactical Profile:** *Fast structural inversion layout designed to create asymmetric open vectors across the board.*
+> * **System Status:** `HIGH_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
 
