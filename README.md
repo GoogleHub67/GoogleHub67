@@ -232,10 +232,10 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_066]—Hubsch Gambit**
+> **[GAMBIT_138]—Nimzo-Indian Kmoch Gambit**
 >
-> * **Moves:** `1.d4 Nf6 2.Nc3 d5 3.e4 Nxe4 4.Nxe4 dxe4`
-> * **Tactical Profile:** *Fast structural inversion layout designed to create asymmetric open vectors across the board.*
+> * **Moves:** `1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.f3 d5 5.a3 Bxc3+ 6.bxc3 c5 7.cxd5 Nxd5 8.dxc5`
+> * **Tactical Profile:** *Doubled structural pawn system converted into raw vertical open-lane attacking energy across the center core.*
 > * **System Status:** `HIGH_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
