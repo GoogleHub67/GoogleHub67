@@ -232,11 +232,11 @@ Clicking below runs a 1978 retro-typewriter loop matching my current system proc
 
 <!-- CHESS_WISDOM_START -->
 ### ♟ Telemetry Broadcast: Gambit of the Day
-> **[GAMBIT_104]—Durkin Gambit**
+> **[GAMBIT_135]—Semi-Slav Shirov Gambit**
 >
-> * **Moves:** `1.Na3 e5 2.Nc4 Nc6 3.e4`
-> * **Tactical Profile:** *Flank deployment anomaly targeting central infiltration routes from highly unusual diagonal grid setups.*
-> * **System Status:** `HIGH_VOLATILITY`
+> * **Moves:** `1.d4 d5 2.c4 e6 3.Nc3 c6 4.Nf3 Nf6 5.Bg5 h6 6.Bh4 g5 7.Bg3 dxc4 8.e4 b5`
+> * **Tactical Profile:** *Hyper-complex tactical interface trading structural baseline protections for total cross-board space control.*
+> * **System Status:** `MAXIMUM_VOLATILITY`
 
 <!-- CHESS_WISDOM_END -->
 
